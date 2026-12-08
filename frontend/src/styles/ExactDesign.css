@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Exact Color Palette from Reference */
+:root {
+  --bg-main: #0B0B12;
+  --bg-sidebar: #15151F;
+  --bg-card: #171720;
+  --bg-secondary: #20202B;
+  --border: #292936;
+  --purple: #8B5CF6;
+  --cyan: #22D3EE;
+  --green: #4ADE80;
+  --yellow: #FACC15;
+  --red: #F87171;
+  --text-main: #F8FAFC;
+  --text-secondary: #9CA3AF;
+
+  --gradient-primary: linear-gradient(135deg, #8B5CF6 0%, #22D3EE 100%);
+  --gradient-purple: linear-gradient(135deg, #8B5CF6 0%, #7C3AED 100%);
+  --gradient-cyan: linear-gradient(135deg, #22D3EE 0%, #06B6D4 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--purple);
+}
